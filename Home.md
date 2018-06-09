@@ -87,4 +87,4 @@ client로부터 전달받은, 사용자가 본 시각 데이터를 받아 처리
 
 ***
 
-## [5. 제작자](https://github.com/Team-PYL/CapstoneDesign-VVFC/wiki/0.-Credits)
+## [5. 제작자](https://github.com/Team-PYL/CapstoneDesign-VVFC/wiki/Credits)
