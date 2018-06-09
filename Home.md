@@ -33,6 +33,9 @@ Android OS 기반의 모바일 기기를 사용하여 VR 영상을 시청할 때
  > `git clone https://github.com/Team-PYL/CapstoneDesign-VVFC.git`
 3. 클라이언트의 res/values 중 EdgeX 서버에 대한 IP를 본인의 EdgeX 서버 컴퓨터 IP로 수정한다.
 4. 서버의 Dashboard 프로젝트 중, IP와 관련된 부분을 본인의 EdgeX 서버 컴퓨터 IP로 수정한다.
+5. EdgeX 서버를 실행한다
+6. Python 기반의 dashboard 서버를 실행한다(`Middleware-Server`).
+7. 클라이언트를 실행한다. 이 때, 영상 선택 후, `EdgeX Server is Running`이라는 토스트 메시지가 표시되면 정상적으로 서버와 연결된 것이다.
 
 ***
 
