@@ -85,8 +85,6 @@ client로부터 전달받은, 사용자가 본 시각 데이터를 받아 처리
 - Opportunities : 많은 수의 VR 영상이 스트리밍 서비스를 기다리고 있지만, 효율적으로 개발하여 사용할 수 있는 서비스가 없다.
 - Threats : 다른 스트리밍 서비스 또한 마찬가지로 빠른 속도로 발전할 것이다.
 
+***
 
-## [0. Credits](https://github.com/Team-PYL/CapstoneDesign-VVFC/wiki/0.-Credits)
-### [1. Introduction](https://github.com/Team-PYL/CapstoneDesign-VVFC/wiki/1.-Introduction)
-### [2. Server Side](https://github.com/Team-PYL/CapstoneDesign-VVFC/wiki/2.-Server-Side)
-### [3. Client Side](https://github.com/Team-PYL/CapstoneDesign-VVFC/wiki/3.-Client-Side)
+## [5. 제작자](https://github.com/Team-PYL/CapstoneDesign-VVFC/wiki/0.-Credits)
